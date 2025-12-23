@@ -1,0 +1,26 @@
+/* CSS Variables */
+:root {
+  --amazon-dark: #131921;
+  --amazon-nav: #232f3e;
+  --amazon-orange: #febd69;
+  --amazon-orange-hover: #f3a847;
+  --amazon-yellow: #ffd814;
+  --amazon-yellow-hover: #f7ca00;
+  --amazon-text: #0f1111;
+  --amazon-link: #007185;
+  --amazon-red: #c7511f;
+  --transition-fast: 0.15s ease;
+  --transition-normal: 0.3s ease;
+}
+
+*{
+  margin: 0; 
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body{
+  background-color: #E3E6E6;
+  font-family: "Amazon Ember", Arial, sans-serif;
+  padding-top: 100px;
+}

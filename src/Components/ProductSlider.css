@@ -1,0 +1,64 @@
+/* Product Slider Styles */
+
+.slick-slider {
+  margin: 0 -8px;
+}
+
+.slick-slide {
+  padding: 0 8px;
+}
+
+.slick-slide > div {
+    display: flex;
+}
+
+.slick-track {
+    display: flex;
+  align-items: stretch;
+}
+
+.slick-list {
+  overflow: hidden;
+}
+
+/* Override slick arrow defaults */
+.slick-prev,
+.slick-next {
+  display: none !important;
+}
+
+/* Ensure cards take full height */
+.slick-slide > div > * {
+  height: 100%;
+}
+
+/* Responsive Styles */
+@media (max-width: 1200px) {
+  .slick-slider {
+    margin: 0 -6px;
+  }
+  
+  .slick-slide {
+    padding: 0 6px;
+  }
+}
+
+@media (max-width: 768px) {
+  .slick-slider {
+    margin: 0 -4px;
+  }
+  
+  .slick-slide {
+    padding: 0 4px;
+  }
+}
+
+@media (max-width: 480px) {
+  .slick-slider {
+    margin: 0 -2px;
+  }
+  
+  .slick-slide {
+    padding: 0 2px;
+  }
+}
