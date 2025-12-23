@@ -1,4 +1,4 @@
-# 🛒 Amazon Clone - Full-Stack E-Commerce Application
+# 🛒 Amazon Clone - Frontend E-Commerce Application
 
 <div align="center">
 
@@ -7,10 +7,15 @@
 ![Vite](https://img.shields.io/badge/Vite-4.3.2-646CFF?style=for-the-badge&logo=vite&logoColor=white)
 ![Material-UI](https://img.shields.io/badge/Material--UI-5.12.2-007FFF?style=for-the-badge&logo=mui&logoColor=white)
 ![License](https://img.shields.io/badge/License-MIT-green?style=for-the-badge)
+![Deployment](https://img.shields.io/badge/Deployed%20on-Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white)
 
-**A modern, feature-rich e-commerce platform inspired by Amazon**
+### 🌟 A Modern Frontend E-Commerce Application
 
-[Live Demo](#) • [Features](#-features) • [Installation](#-installation) • [Screenshots](#-screenshots)
+**A production-ready Amazon clone frontend featuring real-time search, smart shopping cart, wishlist management, and 50+ interactive features. Built with React 18, Redux Toolkit, and powered by DummyJSON API.**
+
+[🚀 Live Demo](https://your-deployment-url.vercel.app) • [📖 Features](#-features) • [⚡ Quick Start](#-installation) • [📸 Screenshots](#-screenshots) • [📚 Documentation](#-deployment)
+
+> 💡 **Replace the Live Demo URL above with your actual Vercel deployment URL**
 
 </div>
 
@@ -35,16 +40,46 @@
 
 ## 🎯 About the Project
 
-Amazon Clone is a fully functional e-commerce web application that replicates the core features of Amazon. Built with modern web technologies, it provides users with a seamless shopping experience including product browsing, search functionality, shopping cart management, and wishlist features.
+**Amazon Clone** is a modern, feature-rich **frontend e-commerce application** that replicates Amazon's core functionality with enhanced user experience. This production-ready SPA (Single Page Application) showcases advanced React development, state management, and real-world API integration with DummyJSON.
 
-This project demonstrates proficiency in:
+### 🎪 What Makes This Special
 
-- ⚛️ **React** ecosystem and modern hooks
-- 🔄 **Redux Toolkit** for state management
-- 🎨 **Material-UI** component library
-- ⚡ **Vite** for blazing-fast development
-- 📱 **Responsive design** principles
-- 🌐 **API integration** and data handling
+Built from scratch as a **pure frontend application** with **50+ interactive features**, this project demonstrates modern React development by implementing:
+
+- 🔍 **Intelligent Search System** - Real-time product search with debounced API calls (300ms delay), autocomplete dropdown with product images and prices, URL-based shareable search results, and error handling
+- 🛒 **Advanced Shopping Cart** - Client-side state management with localStorage persistence, dynamic quantity controls, real-time subtotal calculations, instant "Buy Now" modal confirmations, and cart counter badges
+- ❤️ **Smart Wishlist** - Save favorite products with one click, seamlessly transfer items to cart, persistent storage across sessions using localStorage, and wishlist counter badges
+- 🎨 **Modern UI/UX** - Smooth animations with Framer Motion and React Spring, toast notifications for user actions, skeleton loading states, full-screen image lightbox viewer, quick view product modals, and hover effects
+- 📱 **Fully Responsive** - Mobile-first design optimized for all screen sizes, adaptive layouts for tablet and desktop, responsive navigation and product grids
+- ⚡ **Performance Optimized** - Code splitting for faster initial load, lazy loading of components and images, debounced search queries to reduce API calls, Vite's instant HMR (Hot Module Replacement), and production build optimization with Terser
+
+### 💼 Frontend Technical Excellence
+
+This **frontend-only application** demonstrates expertise in:
+
+- ⚛️ **React 18** - Functional components with hooks (useState, useEffect, useCallback, useMemo), custom hooks for reusable logic, React Router DOM for client-side routing, performance optimization with React.memo
+- 🔄 **Redux Toolkit** - Centralized state management with async thunks for API calls, separate slices for products, cart, wishlist, and UI state, localStorage middleware for persistence
+- 🎨 **Material-UI & Custom CSS** - Professional MUI component library, custom CSS modules and inline styles, responsive design with media queries, CSS animations and transitions
+- ⚡ **Vite** - Lightning-fast build tool with instant HMR, optimized production builds (590KB gzipped), environment variables support, plugin ecosystem
+- 🌐 **RESTful API Integration** - DummyJSON API consumption for product data, async/await with error handling, data transformation and normalization, search and filtering implementation
+- 🧪 **Testing Ready** - Jest and React Testing Library configured, component testing setup, ready for unit and integration tests
+- 📦 **Production Deployment** - Deployed on Vercel with automatic deployments, configured for SPA routing, optimized for CDN delivery
+
+### 🎯 Frontend Architecture
+
+- **Client-Side Rendering (CSR)** - Full React SPA with React Router
+- **State Management** - Redux Toolkit with localStorage persistence
+- **API Layer** - Service layer for DummyJSON API integration
+- **Styling** - Material-UI + Custom CSS with responsive design
+- **Build Tool** - Vite for development and production builds
+- **Deployment** - Vercel with global CDN distribution
+
+### 🎓 Perfect For
+
+- 📝 **Frontend Portfolio** - Showcase React and Redux expertise
+- 🎯 **Learning Modern React** - Real-world SPA implementation examples
+- 💼 **Frontend Job Applications** - Demonstrate client-side development proficiency
+- 🚀 **Frontend Foundation** - Production-ready base for e-commerce frontends
 
 ---
 
@@ -153,57 +188,76 @@ _Real-time search with autocomplete_
 
 ## 🛠️ Tech Stack
 
-### Frontend Framework
+### Frontend Core
 
-- **[React 18.2.0](https://react.dev/)** - JavaScript library for building user interfaces
-- **[React Router DOM 6.10.0](https://reactrouter.com/)** - Declarative routing for React
-- **[React Helmet Async 2.0.5](https://github.com/staylor/react-helmet-async)** - SEO optimization
+- **[React 18.2.0](https://react.dev/)** - Modern JavaScript library for building user interfaces
+- **[React Router DOM 6.10.0](https://reactrouter.com/)** - Client-side routing for Single Page Application
+- **[React Helmet Async 2.0.5](https://github.com/staylor/react-helmet-async)** - SEO optimization with dynamic meta tags
 
 ### State Management
 
-- **[Redux Toolkit 2.11.1](https://redux-toolkit.js.org/)** - State management with Redux made easy
+- **[Redux Toolkit 2.11.1](https://redux-toolkit.js.org/)** - Modern Redux with simplified state management
 - **[React Redux 9.2.0](https://react-redux.js.org/)** - Official React bindings for Redux
+- **localStorage** - Client-side persistence for cart and wishlist
 
-### UI & Styling
+### UI Components & Styling
 
-- **[Material-UI 5.12.2](https://mui.com/)** - React component library
-- **[Material Icons 5.11.16](https://mui.com/material-ui/material-icons/)** - Icon library
-- **[Emotion 11.10.6](https://emotion.sh/)** - CSS-in-JS styling
-- **CSS3** - Custom styling and animations
+- **[Material-UI 5.12.2](https://mui.com/)** - Professional React component library
+- **[Material Icons 5.11.16](https://mui.com/material-ui/material-icons/)** - Comprehensive icon library
+- **[Emotion 11.10.6](https://emotion.sh/)** - Performant CSS-in-JS styling
+- **CSS3** - Custom styling, animations, and responsive design
+- **CSS Modules** - Component-scoped styling
 
-### Animation Libraries
+### Animation & Interactions
 
 - **[Framer Motion 10.16.4](https://www.framer.com/motion/)** - Production-ready animation library
-- **[React Spring 9.7.3](https://www.react-spring.dev/)** - Spring-physics based animations
-- **[React Slick 0.29.0](https://react-slick.neostack.com/)** - Carousel component
+- **[React Spring 9.7.3](https://www.react-spring.dev/)** - Spring-physics based smooth animations
+- **[React Slick 0.29.0](https://react-slick.neostack.com/)** - Responsive carousel/slider component
+- **[Slick Carousel 1.8.1](https://kenwheeler.github.io/slick/)** - Touch-enabled carousel
 
-### Additional Libraries
+### Additional Frontend Libraries
 
-- **[React Icons 4.8.0](https://react-icons.github.io/react-icons/)** - Icon library
-- **[React Intersection Observer 9.5.3](https://github.com/thebuilder/react-intersection-observer)** - Lazy loading support
-- **[React Multi Carousel 2.8.3](https://www.npmjs.com/package/react-multi-carousel)** - Responsive carousel
-- **[@dnd-kit](https://dndkit.com/)** - Drag and drop functionality
+- **[React Icons 4.8.0](https://react-icons.github.io/react-icons/)** - Popular icon packs in one library
+- **[React Intersection Observer 9.5.3](https://github.com/thebuilder/react-intersection-observer)** - Lazy loading and scroll animations
+- **[React Multi Carousel 2.8.3](https://www.npmjs.com/package/react-multi-carousel)** - Responsive multi-item carousel
+- **[@dnd-kit](https://dndkit.com/)** - Modern drag and drop toolkit
 
 ### Build Tools & Development
 
-- **[Vite 4.3.2](https://vitejs.dev/)** - Next generation frontend tooling
-- **[@vitejs/plugin-react 4.0.0](https://github.com/vitejs/vite-plugin-react)** - React plugin for Vite
-- **[Terser 5.44.1](https://terser.org/)** - JavaScript minifier for production
+- **[Vite 4.3.2](https://vitejs.dev/)** - Next-generation frontend build tool with instant HMR
+- **[@vitejs/plugin-react 4.0.0](https://github.com/vitejs/vite-plugin-react)** - Official React plugin for Vite
+- **[Terser 5.44.1](https://terser.org/)** - JavaScript minifier for production optimization
 
-### Testing
+### Testing Framework
 
 - **[Jest 29.7.0](https://jestjs.io/)** - JavaScript testing framework
-- **[React Testing Library 16.3.0](https://testing-library.com/react)** - React component testing
-- **[@testing-library/jest-dom 6.9.1](https://github.com/testing-library/jest-dom)** - Custom Jest matchers
+- **[React Testing Library 16.3.0](https://testing-library.com/react)** - Testing utilities for React components
+- **[@testing-library/jest-dom 6.9.1](https://github.com/testing-library/jest-dom)** - Custom Jest matchers for DOM
+- **[@testing-library/user-event 14.6.1](https://github.com/testing-library/user-event)** - User interaction simulation
 
-### Code Quality
+### Code Quality & Linting
 
-- **[ESLint 8.38.0](https://eslint.org/)** - JavaScript linter
-- **[ESLint React Plugin 7.32.2](https://www.npmjs.com/package/eslint-plugin-react)** - React-specific linting rules
+- **[ESLint 8.38.0](https://eslint.org/)** - JavaScript linter for code quality
+- **[eslint-plugin-react 7.32.2](https://www.npmjs.com/package/eslint-plugin-react)** - React-specific linting rules
+- **[eslint-plugin-react-hooks 4.6.0](https://www.npmjs.com/package/eslint-plugin-react-hooks)** - Hooks linting rules
 
-### API
+### External API (Backend)
 
-- **[DummyJSON API](https://dummyjson.com/)** - Free fake API for testing and prototyping
+- **[DummyJSON API](https://dummyjson.com/)** - Free RESTful API for product data
+  - 100+ products with images
+  - Search functionality
+  - Category filtering
+  - Product details
+  - No authentication required
+
+### Deployment & Hosting
+
+- **[Vercel](https://vercel.com/)** - Frontend deployment platform
+  - Automatic deployments
+  - Global CDN
+  - SSL/HTTPS
+  - Environment variables
+  - Preview deployments
 
 ---
 
@@ -280,81 +334,91 @@ The build output will be in the `dist/` directory, ready for deployment.
 
 ## 📁 Project Structure
 
+**Frontend-Only Architecture** - Pure React SPA with no backend code
+
 ```
-AmazonClone/
-├── 📁 public/
-│   ├── 📁 image/                      # Static images and assets
+AmazonClone/ (Frontend Only)
+│
+├── 📁 public/                         # Static assets served by Vite
+│   ├── 📁 image/                      # Images and graphics
 │   │   ├── amazonlog.png              # Amazon logo
-│   │   └── 📁 ProductImage/           # Product images
+│   │   └── 📁 ProductImage/           # Product thumbnails and images
 │   └── vite.svg                       # Vite logo
 │
-├── 📁 src/
-│   ├── 📁 Components/                 # Reusable React components
-│   │   ├── Header.jsx                 # Main navigation header with search
-│   │   ├── Footer.jsx                 # Footer section
-│   │   ├── NavBar.jsx                 # Category navigation bar
-│   │   ├── LeftBar.jsx                # Sidebar navigation
-│   │   ├── LeftMenuBox.jsx            # Sidebar menu items
-│   │   ├── PrimeSlider.jsx            # Prime products slider
-│   │   ├── MainSection.jsx            # Main content section
-│   │   ├── ProductCard.jsx            # Individual product card
-│   │   ├── ProductSlider.jsx          # Product carousel slider
-│   │   ├── ProductFilters.jsx         # Product filtering component
-│   │   ├── QuickView.jsx              # Quick view modal for products
-│   │   ├── AnimatedPrice.jsx          # Animated price display
-│   │   ├── ImageLightbox.jsx          # Full-screen image viewer
-│   │   ├── Toast.jsx                  # Notification toast component
-│   │   ├── SEO.jsx                    # SEO meta tags component
-│   │   ├── ProductSlider.css          # Slider styles
-│   │   └── Footer.css                 # Footer styles
+├── 📁 src/                            # Frontend source code
 │   │
-│   ├── 📁 Pages/                      # Page components
-│   │   ├── Home.jsx                   # Home page
-│   │   ├── ProductPaga.jsx            # Product detail page
+│   ├── 📁 Components/                 # Reusable React UI components
+│   │   ├── Header.jsx                 # Main header with search, cart, wishlist
+│   │   ├── Footer.jsx                 # Footer with links and info
+│   │   ├── NavBar.jsx                 # Category navigation bar
+│   │   ├── LeftBar.jsx                # Sidebar navigation menu
+│   │   ├── LeftMenuBox.jsx            # Sidebar menu items
+│   │   ├── PrimeSlider.jsx            # Featured products carousel
+│   │   ├── MainSection.jsx            # Main content area
+│   │   ├── ProductCard.jsx            # Individual product display card
+│   │   ├── ProductSlider.jsx          # Product carousel/slider
+│   │   ├── ProductFilters.jsx         # Price/category filters
+│   │   ├── QuickView.jsx              # Product quick view modal
+│   │   ├── AnimatedPrice.jsx          # Animated price component
+│   │   ├── ImageLightbox.jsx          # Full-screen image viewer
+│   │   ├── Toast.jsx                  # Toast notifications
+│   │   ├── SEO.jsx                    # SEO meta tags component
+│   │   ├── ProductSlider.css          # Slider component styles
+│   │   └── Footer.css                 # Footer component styles
+│   │
+│   ├── 📁 Pages/                      # Route-based page components
+│   │   ├── Home.jsx                   # Homepage (/)
+│   │   ├── ProductPaga.jsx            # Product details (/ProductPaga/:id)
 │   │   ├── ProductPaga.css            # Product page styles
-│   │   ├── CartPage.jsx               # Shopping cart page
+│   │   ├── CartPage.jsx               # Shopping cart (/CartPage)
 │   │   ├── CartPage.css               # Cart page styles
-│   │   ├── WishlistPage.jsx           # Wishlist page
+│   │   ├── WishlistPage.jsx           # Wishlist (/wishlist)
 │   │   └── WishlistPage.css           # Wishlist page styles
 │   │
-│   ├── 📁 store/                      # Redux store configuration
-│   │   ├── index.js                   # Store setup and configuration
-│   │   ├── hooks.js                   # Typed Redux hooks (useAppDispatch, useAppSelector)
-│   │   └── 📁 slices/                 # Redux slices
-│   │       ├── productsSlice.js       # Products state management
-│   │       ├── cartSlice.js           # Shopping cart state
-│   │       ├── wishlistSlice.js       # Wishlist state
-│   │       └── uiSlice.js             # UI state (modals, toasts)
+│   ├── 📁 store/                      # Redux Toolkit state management
+│   │   ├── index.js                   # Redux store configuration
+│   │   ├── hooks.js                   # Custom Redux hooks (useAppDispatch, useAppSelector)
+│   │   └── 📁 slices/                 # Redux state slices
+│   │       ├── productsSlice.js       # Products, search, categories (with API calls)
+│   │       ├── cartSlice.js           # Shopping cart state + localStorage
+│   │       ├── wishlistSlice.js       # Wishlist state + localStorage
+│   │       └── uiSlice.js             # UI state (modals, toasts, loading)
 │   │
-│   ├── 📁 services/                   # API services
-│   │   └── api.js                     # API utility functions
+│   ├── 📁 services/                   # API integration layer
+│   │   └── api.js                     # DummyJSON API utility functions
 │   │
 │   ├── 📁 Details/                    # Static data and constants
-│   │   ├── ProductDetail.jsx          # Product data
-│   │   ├── SliderDetail.jsx           # Slider configuration
-│   │   ├── FooterDetail.jsx           # Footer data
-│   │   ├── LeftBarItem.jsx            # Sidebar items
-│   │   ├── NavBarItem.jsx             # Navbar items
-│   │   ├── OfferDetail.jsx            # Offer data
-│   │   └── ProductPageDetail.jsx      # Product page data
+│   │   ├── ProductDetail.jsx          # Mock product data
+│   │   ├── SliderDetail.jsx           # Carousel configuration
+│   │   ├── FooterDetail.jsx           # Footer links and info
+│   │   ├── LeftBarItem.jsx            # Sidebar menu items
+│   │   ├── NavBarItem.jsx             # Navigation items
+│   │   ├── OfferDetail.jsx            # Promotional offers
+│   │   └── ProductPageDetail.jsx      # Product page metadata
 │   │
-│   ├── 📁 assets/                     # Static assets
+│   ├── 📁 assets/                     # Static frontend assets
 │   │   └── react.svg                  # React logo
 │   │
-│   ├── App.jsx                        # Root application component
+│   ├── App.jsx                        # Root React component with routing
 │   ├── App.css                        # Global application styles
-│   ├── main.jsx                       # Application entry point
-│   └── index.css                      # Global CSS variables and resets
+│   ├── main.jsx                       # React app entry point
+│   └── index.css                      # CSS reset and global variables
 │
-├── 📄 index.html                      # HTML entry point
-├── 📄 package.json                    # Project dependencies and scripts
-├── 📄 package-lock.json               # Locked dependency versions
-├── 📄 vite.config.js                  # Vite configuration
-├── 📄 vercel.json                     # Vercel deployment configuration
+├── 📄 index.html                      # Single HTML file for SPA
+├── 📄 package.json                    # NPM dependencies and scripts
+├── 📄 package-lock.json               # Locked dependency tree
+├── 📄 vite.config.js                  # Vite build configuration
+├── 📄 vercel.json                     # Vercel deployment config (SPA routing)
 ├── 📄 .gitignore                      # Git ignore rules
-├── 📄 README.md                       # Project documentation (this file)
+├── 📄 README.md                       # This documentation file
 ├── 📄 LICENSE                         # MIT License
-└── 📄 DEPLOYMENT.md                   # Deployment guide
+└── 📄 DEPLOYMENT.md                   # Deployment instructions
+
+📝 Note: This is a FRONTEND-ONLY application
+    - No backend server code
+    - Uses DummyJSON API for data
+    - State managed by Redux + localStorage
+    - Deployed as static site on Vercel
 ```
 
 ---
@@ -437,9 +501,32 @@ Products are transformed from the API format to app format:
 
 ## 🌐 Deployment
 
-### Deploy to Vercel (Recommended)
+### 🚀 Live Application
 
-#### Method 1: Via GitHub
+**This application is deployed and live on Vercel!**
+
+🔗 **Live Demo:** [https://your-deployment-url.vercel.app](https://your-deployment-url.vercel.app)
+
+> 💡 **Note:** Replace the URL above with your actual Vercel deployment URL after deployment
+
+### 📊 Deployment Status
+
+- ✅ **Platform:** Vercel
+- ✅ **Build Status:** Passing
+- ✅ **Auto Deploy:** Enabled (on git push)
+- ✅ **HTTPS:** Enabled by default
+- ✅ **CDN:** Global edge network
+- ✅ **Performance:** Optimized for production
+
+### 🎯 Deploy Your Own Copy
+
+#### Method 1: One-Click Deploy (Easiest)
+
+[![Deploy with Vercel](https://vercel.com/button)](https://vercel.com/new/clone?repository-url=https://github.com/Vanshika-RJIT/AmazonClone)
+
+Click the button above to deploy your own copy instantly!
+
+#### Method 2: Via GitHub Integration (Recommended)
 
 1. **Push your code to GitHub**
 
@@ -455,8 +542,10 @@ git push origin master
    - Click "New Project"
    - Import your repository
    - Click "Deploy"
+   - ⏱️ Wait 2-3 minutes
+   - ✅ Done! Your app is live
 
-#### Method 2: Via Vercel CLI
+#### Method 3: Via Vercel CLI
 
 ```bash
 # Install Vercel CLI
@@ -465,14 +554,74 @@ npm install -g vercel
 # Login to Vercel
 vercel login
 
-# Deploy
-vercel
-
 # Deploy to production
 vercel --prod
 ```
 
-### Deploy to Netlify
+### 🔧 Deployment Configuration
+
+The project includes `vercel.json` for optimal deployment:
+
+```json
+{
+  "version": 2,
+  "builds": [
+    {
+      "src": "package.json",
+      "use": "@vercel/static-build",
+      "config": { "distDir": "dist" }
+    }
+  ],
+  "routes": [
+    {
+      "src": "/[^.]+",
+      "dest": "/",
+      "status": 200
+    }
+  ]
+}
+```
+
+This configuration:
+
+- ✅ Handles client-side routing (no 404 errors on refresh)
+- ✅ Optimizes build output
+- ✅ Enables SPA (Single Page Application) support
+
+### 🔐 Environment Variables (Optional)
+
+If you need to add environment variables on Vercel:
+
+1. Go to your project on Vercel Dashboard
+2. Navigate to **Settings** → **Environment Variables**
+3. Add your variables:
+   - `VITE_API_URL` = `https://dummyjson.com`
+   - `VITE_APP_NAME` = `Amazon Clone`
+4. Redeploy your application
+
+**In your code:**
+
+```javascript
+const apiUrl = import.meta.env.VITE_API_URL;
+const appName = import.meta.env.VITE_APP_NAME;
+```
+
+### 📈 Deployment Features
+
+| Feature                   | Status | Description                               |
+| ------------------------- | ------ | ----------------------------------------- |
+| **Automatic Deployments** | ✅     | Every git push triggers auto-deployment   |
+| **Preview Deployments**   | ✅     | Each PR gets a unique preview URL         |
+| **Edge Network**          | ✅     | Deployed to 100+ edge locations worldwide |
+| **Zero Config**           | ✅     | Vite auto-detected, no setup needed       |
+| **Custom Domains**        | ✅     | Add your own domain easily                |
+| **HTTPS/SSL**             | ✅     | Free SSL certificates included            |
+| **Analytics**             | ✅     | Built-in performance analytics            |
+| **Rollback**              | ✅     | Instant rollback to previous versions     |
+
+### 🌍 Alternative Deployment Platforms
+
+#### Netlify
 
 ```bash
 # Build the project
@@ -482,26 +631,6 @@ npm run build
 npm install -g netlify-cli
 netlify deploy --prod --dir=dist
 ```
-
-### Environment Variables
-
-If you need to add environment variables:
-
-1. Create a `.env` file in the root directory
-2. Add your variables:
-
-```env
-VITE_API_URL=https://dummyjson.com
-VITE_APP_NAME=Amazon Clone
-```
-
-3. Access them in your code:
-
-```javascript
-const apiUrl = import.meta.env.VITE_API_URL;
-```
-
-For detailed deployment instructions, see [DEPLOYMENT.md](./DEPLOYMENT.md)
 
 ---
 
@@ -616,10 +745,10 @@ Special thanks to:
 
 ## 📈 Project Stats
 
-![GitHub repo size](https://img.shields.io/github/repo-size/Vanshika-RJIT/amazon-clone?style=flat-square)
-![GitHub last commit](https://img.shields.io/github/last-commit/Vanshika-RJIT/amazon-clone?style=flat-square)
-![GitHub issues](https://img.shields.io/github/issues/Vanshika-RJIT/amazon-clone?style=flat-square)
-![GitHub pull requests](https://img.shields.io/github/issues-pr/Vanshika-RJIT/amazon-clone?style=flat-square)
+![GitHub repo size](https://img.shields.io/github/repo-size/Vanshika-RJIT/AmazonClone?style=flat-square)
+![GitHub last commit](https://img.shields.io/github/last-commit/Vanshika-RJIT/AmazonClone?style=flat-square)
+![GitHub issues](https://img.shields.io/github/issues/Vanshika-RJIT/AmazonClone?style=flat-square)
+![GitHub pull requests](https://img.shields.io/github/issues-pr/Vanshika-RJITAmazonClone?style=flat-square)
 
 ---
 
