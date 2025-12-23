@@ -743,15 +743,6 @@ Special thanks to:
 
 ---
 
-## 📈 Project Stats
-
-![GitHub repo size](https://img.shields.io/github/repo-size/Vanshika-RJIT/AmazonClone?style=flat-square)
-![GitHub last commit](https://img.shields.io/github/last-commit/Vanshika-RJIT/AmazonClone?style=flat-square)
-![GitHub issues](https://img.shields.io/github/issues/Vanshika-RJIT/AmazonClone?style=flat-square)
-![GitHub pull requests](https://img.shields.io/github/issues-pr/Vanshika-RJITAmazonClone?style=flat-square)
-
----
-
 ## ⭐ Show Your Support
 
 If you found this project helpful or interesting, please give it a ⭐ on GitHub!
