@@ -1,4 +1,4 @@
-# 🛒 Amazon Clone - Full-Stack E-Commerce Application
+# 🛒 Amazon Clone - Frontend E-Commerce Application
 
 <div align="center">
 
