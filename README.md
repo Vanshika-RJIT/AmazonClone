@@ -13,7 +13,7 @@
 
 **A production-ready Amazon clone frontend featuring real-time search, smart shopping cart, wishlist management, and 50+ interactive features. Built with React 18, Redux Toolkit, and powered by DummyJSON API.**
 
-[🚀 Live Demo](https://amazon-clone-git-main-vanshikas-projects-2aa865e4.vercel.app/) • [📖 Features](#-features) • [⚡ Quick Start](#-installation) • [📸 Screenshots](#-screenshots) • [📚 Documentation](#-deployment)
+[🚀 Live Demo](https://amazon-clone-smoky-zeta.vercel.app/) • [📖 Features](#-features) • [⚡ Quick Start](#-installation) • [📸 Screenshots](#-screenshots) • [📚 Documentation](#-deployment)
 
 </div>
 
@@ -503,7 +503,7 @@ Products are transformed from the API format to app format:
 
 **This application is deployed and live on Vercel!**
 
-🔗 **Live Demo:** [https://your-deployment-url.vercel.app](https://amazon-clone-git-main-vanshikas-projects-2aa865e4.vercel.app/)
+🔗 **Live Demo:** [https://amazon-clone-smoky-zeta.vercel.app/](https://amazon-clone-smoky-zeta.vercel.app/)
 
 ### 📊 Deployment Status
 
