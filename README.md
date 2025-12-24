@@ -180,8 +180,6 @@ _Save and manage favorite products_
 _Real-time search with autocomplete_
 ![Search](./screenshots/search.png)
 
-> **Note:** To add screenshots, create a `screenshots` folder in the root directory and add your images there.
-
 ---
 
 ## 🛠️ Tech Stack
