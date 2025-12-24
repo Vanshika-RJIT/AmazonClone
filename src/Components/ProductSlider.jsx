@@ -9,7 +9,7 @@ import FavoriteBorderIcon from "@mui/icons-material/FavoriteBorder";
 import FavoriteIcon from "@mui/icons-material/Favorite";
 import AddShoppingCartIcon from "@mui/icons-material/AddShoppingCart";
 import VisibilityIcon from "@mui/icons-material/Visibility";
-import { useRef, useState } from "react";
+import { useRef, useState, useMemo } from "react";
 import { useDispatch, useSelector } from "react-redux";
 import { motion } from "framer-motion";
 import { addToCart, selectIsInCart } from "../store/slices/cartSlice";
@@ -197,6 +197,9 @@ const ProductCard = ({ product, onQuickView }) => {
   const inCart = useSelector(selectIsInCart(productId));
   const [isHovered, setIsHovered] = useState(false);
 
+  // Generate rating count once per product (fixes random number changing on hover)
+  const ratingCount = useMemo(() => Math.floor(Math.random() * 1000) + 100, [productId]);
+
   const handleAddToCart = (e) => {
     e.preventDefault();
     e.stopPropagation();
@@ -280,7 +283,7 @@ const ProductCard = ({ product, onQuickView }) => {
               <StarIcon />
               <span>{product.rating?.toFixed(1)}</span>
             </div>
-            <span className="rating-count">({Math.floor(Math.random() * 1000) + 100})</span>
+            <span className="rating-count">({ratingCount})</span>
           </div>
           
           <div className="card-price">

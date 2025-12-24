@@ -1,5 +1,5 @@
 import { motion, AnimatePresence } from 'framer-motion';
-import { useEffect } from 'react';
+import { useEffect, useMemo } from 'react';
 import { useDispatch, useSelector } from 'react-redux';
 import CloseIcon from '@mui/icons-material/Close';
 import StarIcon from '@mui/icons-material/Star';
@@ -14,6 +14,9 @@ import { showToast } from '../store/slices/uiSlice';
 const QuickView = ({ product, isOpen, onClose }) => {
   const dispatch = useDispatch();
   const inWishlist = useSelector(selectIsInWishlist(product?.id));
+
+  // Generate review count once per product (fixes random number changing)
+  const reviewCount = useMemo(() => Math.floor(Math.random() * 5000 + 500), [product?.id]);
 
   useEffect(() => {
     if (isOpen) {
@@ -118,7 +121,7 @@ const QuickView = ({ product, isOpen, onClose }) => {
                 >
                   <StarIcon />
                   <span>{product.rating?.toFixed(1)}</span>
-                  <span className="rating-count">({Math.floor(Math.random() * 5000 + 500)} reviews)</span>
+                  <span className="rating-count">({reviewCount} reviews)</span>
                 </motion.div>
 
                 <motion.div

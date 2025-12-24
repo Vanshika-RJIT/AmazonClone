@@ -1,4 +1,4 @@
-import { useState, useEffect } from "react";
+import { useState, useEffect, useMemo } from "react";
 import { useDispatch, useSelector } from "react-redux";
 import "./ProductPaga.css";
 import StarIcon from "@mui/icons-material/Star";
@@ -38,6 +38,9 @@ const ProductPaga = () => {
   const [showBuyNowModal, setShowBuyNowModal] = useState(false);
   const [showShareModal, setShowShareModal] = useState(false);
   const [copySuccess, setCopySuccess] = useState(false);
+
+  // Generate rating count once per product (fixes random number changing on hover)
+  const ratingCount = useMemo(() => Math.floor(Math.random() * 10000 + 1000), [productId]);
 
   useEffect(() => {
     dispatch(fetchProductById(productId));
@@ -211,7 +214,7 @@ const ProductPaga = () => {
             <div className="stars">{renderStars(product.rating)}</div>
             <span className="rating-value">{product.rating?.toFixed(1)}</span>
             <span className="rating-count">
-              {Math.floor(Math.random() * 10000 + 1000).toLocaleString()} ratings
+              {ratingCount.toLocaleString()} ratings
             </span>
                 </div>
 
